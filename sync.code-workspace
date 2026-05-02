@@ -1,0 +1,17 @@
+{
+    "folders": [
+		{
+			"path": "../../../../AppData/Roaming/Code/User/sync"
+		}
+	],
+    "settings": {
+        "cSpell.words": [
+            "projectiles"
+        ],
+        "aide.convertLanguagePairs": {
+            "jsonc": "abap"
+        },
+        "fittencode.showResourceSubmenu": true,
+        "fittencode.showSubmenu": true
+    }
+}
